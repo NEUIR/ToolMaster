@@ -1,0 +1,6 @@
+api_key: "EMPTY"
+api_base: "http://127.0.0.1:12345/v1"
+temperature: 0.1
+tools_folder: "data/stabletoolbench/ToolEnv2404/tools"
+port: 12005
+model: MirrorAPI-Cache

@@ -1,0 +1,10 @@
+api_key: "https://api.gpt.ge/v1"
+api_base: "sk-ihkrPkTVbMXGZpqD7c7bD45041294b258cBa2e668523841f"
+model: "gpt-4o"
+temperature: 0
+toolbench_url: http://8.130.32.149:8080/rapidapi
+tools_folder: "data/stabletoolbench/ToolEnv2404/tools"
+cache_folder: "tool_response_cache"
+is_save: false
+port: 12006
+log_file: "./server.log"
