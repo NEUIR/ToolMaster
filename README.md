@@ -159,6 +159,8 @@ You can directly download our pre-trained models from [HuggingFace](https://hugg
 ### 1. ToolHop Evaluation
 Evaluate the model's generalization in **multi-hop reasoning** scenarios.
 ```bash
+conda activate toolmaster
+
 # 1. Run inference to generate trajectories
 bash scripts/inference_ToolHop.sh
 
@@ -171,6 +173,8 @@ bash scripts/eval_ToolHop.sh
 Evaluate the model's generalization on **tool-rich** environments (movie database).
 > **Prerequisite:** You need a valid **TMDB API Key** to run this benchmark. You can apply for one [here](https://developer.themoviedb.org/docs/getting-started).
 ```bash
+conda activate toolmaster
+
 # 1. Run inference
 bash scripts/inference_TMDB.sh
 
