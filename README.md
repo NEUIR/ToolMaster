@@ -4,10 +4,10 @@
 <a href="https://github.com/NEUIR/ToolMaster" alt="GitHub">
     <img src="https://img.shields.io/badge/GitHub-ToolMaster-black?logo=github"/>
   </a>
-  <a href="https://arxiv.org/pdf/xxxx" alt="Paper">
+  <a href="https://arxiv.org/pdf/2601.12762" alt="Paper">
     <img src="https://img.shields.io/badge/Paper-ToolMaster-B31B1B?logo=arxiv&logoColor=white"/>
   </a>
-  <a href='https://huggingface.co/your-model-link'>
+  <a href='https://huggingface.co/Kfkcome/ToolMaster-7B'>
   <img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoint-blue'/>
   </a>
 </p>
@@ -97,6 +97,9 @@ bash scripts/conduct_data.sh
 ```
 
 ## 📈 Model Training
+
+> **Note:** If you do not want to train the model from scratch, you may skip this section and directly proceed to [Evaluation](#-evaluation)
+
 
 ### 1. Supervised Fine-Tuning (SFT)
 First, download the backbone model **[Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct)** from HuggingFace.
